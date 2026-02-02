@@ -208,7 +208,7 @@ export default function About() {
           />
           <div className="bg-white rounded-2xl p-8 shadow-xl max-w-2xl mx-auto text-center">
             <img
-              src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=600"
+              src="/images/about/contact-us.webp"
               alt="Office"
               className="w-full h-48 object-cover rounded-xl mb-6"
             />
