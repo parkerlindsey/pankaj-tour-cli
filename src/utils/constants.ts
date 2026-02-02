@@ -120,12 +120,6 @@ export const SERVICES = [
     key: 'railwayTransfer',
     descKey: 'railwayTransferDesc',
   },
-  {
-    id: 'oneway',
-    icon: 'ArrowRight',
-    key: 'oneWayDrop',
-    descKey: 'oneWayDropDesc',
-  },
 ];
 
 export const STATS = [
