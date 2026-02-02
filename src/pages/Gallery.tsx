@@ -3,6 +3,13 @@ import { X, ChevronLeft, ChevronRight } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import PageHero from '../components/ui/PageHero';
 
+const galleryVideos = [
+  { id: 1, src: '/images/video/pankaj-hgihway.mp4', titleEn: 'Highway Journey', titleHi: 'हाईवे यात्रा' },
+  { id: 2, src: '/images/video/vid2.mp4', titleEn: 'Travel Experience', titleHi: 'यात्रा अनुभव' },
+  { id: 3, src: '/images/video/vid3.mp4', titleEn: 'Our Services', titleHi: 'हमारी सेवाएं' },
+  { id: 4, src: '/images/video/vid4.mp4', titleEn: 'Customer Journey', titleHi: 'ग्राहक यात्रा' },
+];
+
 const galleryCategories = [
   { id: 'all', en: 'All', hi: 'सभी' },
   { id: 'fleet', en: 'Our Fleet', hi: 'हमारा फ्लीट' },
@@ -144,20 +151,34 @@ export default function Gallery() {
       )}
 
       <section className="section-padding bg-gray-50">
-        <div className="container-custom mx-auto text-center">
-          <h2 className="heading-lg text-gray-900 mb-4">
-            {isHindi ? 'वीडियो गैलरी' : 'Video Gallery'}
-          </h2>
-          <p className="text-gray-600 mb-8">
-            {isHindi ? 'हमारी सेवाओं का अनुभव देखें' : 'Watch our services in action'}
-          </p>
-          <div className="aspect-video max-w-4xl mx-auto bg-black rounded-2xl flex items-center justify-center">
-            <div className="text-center text-gray-400">
-              <div className="w-20 h-20 mx-auto mb-4 bg-gold-500/20 rounded-full flex items-center justify-center">
-                <div className="w-0 h-0 border-t-8 border-t-transparent border-l-12 border-l-gold-500 border-b-8 border-b-transparent ml-1" />
+        <div className="container-custom mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="heading-lg text-gray-900 mb-4">
+              {isHindi ? 'वीडियो गैलरी' : 'Video Gallery'}
+            </h2>
+            <p className="text-gray-600">
+              {isHindi ? 'हमारी सेवाओं का अनुभव देखें' : 'Watch our services in action'}
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {galleryVideos.map((video) => (
+              <div key={video.id} className="group relative rounded-2xl overflow-hidden bg-black">
+                <video
+                  className="w-full aspect-video object-cover"
+                  controls
+                  preload="metadata"
+                  poster=""
+                >
+                  <source src={video.src} type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4 pointer-events-none">
+                  <p className="text-white font-semibold">
+                    {isHindi ? video.titleHi : video.titleEn}
+                  </p>
+                </div>
               </div>
-              <p>{isHindi ? 'वीडियो जल्द आ रहा है' : 'Video Coming Soon'}</p>
-            </div>
+            ))}
           </div>
         </div>
       </section>
