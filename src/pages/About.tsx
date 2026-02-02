@@ -68,25 +68,25 @@ export default function About() {
             <div className="grid grid-cols-2 gap-4">
               <div className="space-y-4">
                 <img
-                  src="https://images.pexels.com/photos/2876511/pexels-photo-2876511.jpeg?auto=compress&cs=tinysrgb&w=600"
-                  alt="Professional driver"
+                  src="/images/fleet/dzire.webp"
+                  alt="Swift Dzire"
                   className="w-full h-48 object-cover rounded-2xl"
                 />
                 <img
-                  src="https://images.pexels.com/photos/116675/pexels-photo-116675.jpeg?auto=compress&cs=tinysrgb&w=600"
-                  alt="Premium vehicle"
+                  src="/images/fleet/innvoa-crysta.jpg"
+                  alt="Innova Crysta"
                   className="w-full h-64 object-cover rounded-2xl"
                 />
               </div>
               <div className="space-y-4 pt-8">
                 <img
-                  src="https://images.pexels.com/photos/1035108/pexels-photo-1035108.jpeg?auto=compress&cs=tinysrgb&w=600"
-                  alt="Family trip"
+                  src="/images/fleet/ertiga.jpg"
+                  alt="Maruti Ertiga"
                   className="w-full h-64 object-cover rounded-2xl"
                 />
                 <img
-                  src="https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg?auto=compress&cs=tinysrgb&w=600"
-                  alt="Sedan car"
+                  src="/images/fleet/tempo-traveller.jpg"
+                  alt="Tempo Traveller"
                   className="w-full h-48 object-cover rounded-2xl"
                 />
               </div>
