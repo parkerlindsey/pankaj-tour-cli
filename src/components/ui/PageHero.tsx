@@ -14,7 +14,7 @@ interface PageHeroProps {
 export default function PageHero({
   titleKey,
   subtitleKey,
-  backgroundImage = '/images/home/hero.jpg',
+  backgroundImage = '/images/home/hero1.jpg',
   children,
 }: PageHeroProps) {
   const { t } = useLanguage();
