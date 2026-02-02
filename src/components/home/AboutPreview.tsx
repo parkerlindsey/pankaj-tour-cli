@@ -13,7 +13,7 @@ export default function AboutPreview() {
           <div className="relative">
             <div className="relative rounded-2xl overflow-hidden">
               <img
-                src="https://images.pexels.com/photos/2876511/pexels-photo-2876511.jpeg?auto=compress&cs=tinysrgb&w=800"
+                src="/images/home/hero1.jpg"
                 alt="Professional driver"
                 className="w-full h-[400px] object-cover"
               />
