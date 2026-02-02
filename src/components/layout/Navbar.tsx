@@ -129,12 +129,17 @@ export default function Navbar() {
             </a>
           </div>
 
-          <button
-            onClick={() => setIsOpen(!isOpen)}
-            className="xl:hidden text-white p-2 hover:bg-white/10 rounded-lg transition-colors"
-          >
-            {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
+          <div className="flex items-center gap-2 xl:hidden">
+            <div className="md:hidden">
+              <LanguageToggle />
+            </div>
+            <button
+              onClick={() => setIsOpen(!isOpen)}
+              className="text-white p-2 hover:bg-white/10 rounded-lg transition-colors"
+            >
+              {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
         </div>
 
         {isOpen && (
@@ -155,7 +160,6 @@ export default function Navbar() {
               ))}
             </div>
             <div className="flex items-center gap-3 mt-4 pt-4 border-t border-white/10">
-              <LanguageToggle />
               <a
                 href={getCallUrl()}
                 className="flex items-center gap-2 text-white hover:text-gold-500 transition-colors flex-1 justify-center py-2 border border-white/20 rounded-lg"
