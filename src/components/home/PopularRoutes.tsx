@@ -6,14 +6,14 @@ import { POPULAR_ROUTES } from '../../utils/constants';
 import { openWhatsApp } from '../../utils/whatsapp';
 
 const routeImages: Record<string, string> = {
-  delhiToAgra: 'https://images.pexels.com/photos/1603650/pexels-photo-1603650.jpeg?auto=compress&cs=tinysrgb&w=400',
-  delhiToJaipur: 'https://images.pexels.com/photos/3581368/pexels-photo-3581368.jpeg?auto=compress&cs=tinysrgb&w=400',
-  delhiToManali: 'https://images.pexels.com/photos/2356045/pexels-photo-2356045.jpeg?auto=compress&cs=tinysrgb&w=400',
-  delhiToRishikesh: 'https://images.pexels.com/photos/2387418/pexels-photo-2387418.jpeg?auto=compress&cs=tinysrgb&w=400',
-  delhiToHaridwar: 'https://images.pexels.com/photos/5458388/pexels-photo-5458388.jpeg?auto=compress&cs=tinysrgb&w=400',
-  delhiToChandigarh: 'https://images.pexels.com/photos/2846217/pexels-photo-2846217.jpeg?auto=compress&cs=tinysrgb&w=400',
-  delhiToMathura: 'https://images.pexels.com/photos/2161467/pexels-photo-2161467.jpeg?auto=compress&cs=tinysrgb&w=400',
-  delhiToAmritsar: 'https://images.pexels.com/photos/3689659/pexels-photo-3689659.jpeg?auto=compress&cs=tinysrgb&w=400',
+  delhiToAgra: '/images/popular-routes/agra.jpeg',
+  delhiToJaipur: '/images/popular-routes/jaipur.jpg',
+  delhiToManali: '/images/popular-routes/manali1.webp',
+  delhiToRishikesh: '/images/popular-routes/rishikesh.webp',
+  delhiToHaridwar: '/images/popular-routes/haridwar.webp',
+  delhiToChandigarh: '/images/popular-routes/chandigarh.jpg',
+  delhiToMathura: '/images/popular-routes/mathura.webp',
+  delhiToAmritsar: '/images/popular-routes/amritsar.webp',
 };
 
 export default function PopularRoutes() {
