@@ -11,7 +11,7 @@ export default function HeroSection() {
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: 'url(/images/home/hero1.jpg)',
+          backgroundImage: 'url(/images/home/hero.jpg)',
         }}
       >
         <div className="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-black/60" />
