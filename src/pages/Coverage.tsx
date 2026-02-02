@@ -6,11 +6,11 @@ import { COVERAGE_AREAS, POPULAR_ROUTES } from '../utils/constants';
 import { openWhatsApp, getCallUrl, getDirectWhatsAppUrl } from '../utils/whatsapp';
 
 const regionImages: Record<string, string> = {
-  rajasthan: 'https://images.pexels.com/photos/3581368/pexels-photo-3581368.jpeg?auto=compress&cs=tinysrgb&w=400',
-  uttarakhand: 'https://images.pexels.com/photos/2387418/pexels-photo-2387418.jpeg?auto=compress&cs=tinysrgb&w=400',
-  himachal: 'https://images.pexels.com/photos/2356045/pexels-photo-2356045.jpeg?auto=compress&cs=tinysrgb&w=400',
-  punjab: 'https://images.pexels.com/photos/3689659/pexels-photo-3689659.jpeg?auto=compress&cs=tinysrgb&w=400',
-  up: 'https://images.pexels.com/photos/1603650/pexels-photo-1603650.jpeg?auto=compress&cs=tinysrgb&w=400',
+  rajasthan: '/images/coverage-areas/new_district_map_of_rajasthan.png',
+  uttarakhand: '/images/coverage-areas/uttarakhand.png',
+  himachal: '/images/coverage-areas/map_of_himachal_pradesh.png',
+  punjab: '/images/coverage-areas/punjab.webp',
+  up: '/images/coverage-areas/uttar-pradesh.jpg',
 };
 
 const regionNames: Record<string, { en: string; hi: string }> = {
