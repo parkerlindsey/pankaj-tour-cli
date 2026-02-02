@@ -47,7 +47,7 @@ export default function About() {
 
               <div className="flex items-center gap-6 p-6 bg-gray-50 rounded-2xl">
                 <img
-                  src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=200"
+                  src="/images/about/pankaj2.webp"
                   alt={COMPANY_INFO.owner}
                   className="w-24 h-24 rounded-full object-cover border-4 border-gold-500"
                 />

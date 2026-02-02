@@ -47,7 +47,7 @@ export default function AboutPreview() {
 
             <div className="flex items-center gap-4 mb-8 p-4 bg-gray-50 rounded-xl">
               <img
-                src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=200"
+                src="/images/about/pankaj2.webp"
                 alt={COMPANY_INFO.owner}
                 className="w-16 h-16 rounded-full object-cover border-2 border-gold-500"
               />
