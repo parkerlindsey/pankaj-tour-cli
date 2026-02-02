@@ -7,7 +7,6 @@ const galleryCategories = [
   { id: 'all', en: 'All', hi: 'सभी' },
   { id: 'fleet', en: 'Our Fleet', hi: 'हमारा फ्लीट' },
   { id: 'trips', en: 'Trip Highlights', hi: 'यात्रा हाइलाइट्स' },
-  { id: 'customers', en: 'Happy Customers', hi: 'खुश ग्राहक' },
   { id: 'events', en: 'Events', hi: 'इवेंट्स' },
 ];
 
@@ -24,14 +23,10 @@ const galleryImages = [
   { id: 10, category: 'trips', src: '/images/popular-routes/haridwar.webp', titleEn: 'Haridwar Ghat', titleHi: 'हरिद्वार घाट' },
   { id: 11, category: 'trips', src: '/images/popular-routes/chandigarh.jpg', titleEn: 'Chandigarh', titleHi: 'चंडीगढ़' },
   { id: 12, category: 'trips', src: '/images/popular-routes/mathura.webp', titleEn: 'Mathura Temple', titleHi: 'मथुरा मंदिर' },
-  { id: 13, category: 'customers', src: '/images/reviewers-male/irm4.jpg', titleEn: 'Happy Customer', titleHi: 'खुश ग्राहक' },
-  { id: 14, category: 'customers', src: '/images/reviewers-female/irf1.jpg', titleEn: 'Satisfied Client', titleHi: 'संतुष्ट ग्राहक' },
-  { id: 15, category: 'customers', src: '/images/reviewers-male/irm9.jpg', titleEn: 'Corporate Client', titleHi: 'कॉर्पोरेट क्लाइंट' },
-  { id: 16, category: 'customers', src: '/images/reviewers-female/irf2.jpg', titleEn: 'Family Trip', titleHi: 'परिवार यात्रा' },
-  { id: 17, category: 'events', src: '/images/services/wedding-and-evernt.jpg', titleEn: 'Wedding Car', titleHi: 'शादी की कार' },
-  { id: 18, category: 'events', src: '/images/services/corporate-travel.webp', titleEn: 'Corporate Event', titleHi: 'कॉर्पोरेट इवेंट' },
-  { id: 19, category: 'events', src: '/images/services/airport-transfer.jpg', titleEn: 'Airport Transfer', titleHi: 'एयरपोर्ट ट्रांसफर' },
-  { id: 20, category: 'events', src: '/images/services/delhi-sightseeing.jpg', titleEn: 'Delhi Sightseeing', titleHi: 'दिल्ली दर्शन' },
+  { id: 13, category: 'events', src: '/images/services/wedding-and-evernt.jpg', titleEn: 'Wedding Car', titleHi: 'शादी की कार' },
+  { id: 14, category: 'events', src: '/images/services/corporate-travel.webp', titleEn: 'Corporate Event', titleHi: 'कॉर्पोरेट इवेंट' },
+  { id: 15, category: 'events', src: '/images/services/airport-transfer.jpg', titleEn: 'Airport Transfer', titleHi: 'एयरपोर्ट ट्रांसफर' },
+  { id: 16, category: 'events', src: '/images/services/delhi-sightseeing.jpg', titleEn: 'Delhi Sightseeing', titleHi: 'दिल्ली दर्शन' },
 ];
 
 export default function Gallery() {
