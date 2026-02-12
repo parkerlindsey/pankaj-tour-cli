@@ -12,8 +12,15 @@ import CTABanner from '../components/home/CTABanner';
 import FAQPreview from '../components/home/FAQPreview';
 import BlogPreview from '../components/home/BlogPreview';
 import ContactPreview from '../components/home/ContactPreview';
+import { useSEO, SEO_DATA, generateBreadcrumbSchema } from '../utils/seo';
 
 export default function Home() {
+  useSEO({
+    ...SEO_DATA.home,
+    canonicalPath: '/',
+    structuredData: generateBreadcrumbSchema([{ name: 'Home', path: '/' }]),
+  });
+
   return (
     <>
       <HeroSection />

@@ -4,6 +4,7 @@ import PageHero from '../components/ui/PageHero';
 import SectionHeader from '../components/ui/SectionHeader';
 import { COVERAGE_AREAS, POPULAR_ROUTES } from '../utils/constants';
 import { openWhatsApp, getCallUrl, getDirectWhatsAppUrl } from '../utils/whatsapp';
+import { useSEO, SEO_DATA, generateBreadcrumbSchema } from '../utils/seo';
 
 const regionImages: Record<string, string> = {
   rajasthan: '/images/coverage-areas/new_district_map_of_rajasthan.png',
@@ -23,6 +24,15 @@ const regionNames: Record<string, { en: string; hi: string }> = {
 
 export default function Coverage() {
   const { t, isHindi } = useLanguage();
+
+  useSEO({
+    ...SEO_DATA.coverage,
+    canonicalPath: '/coverage',
+    structuredData: generateBreadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Coverage', path: '/coverage' },
+    ]),
+  });
 
   const handleBookRoute = (destination: string) => {
     openWhatsApp({ destination, pickup: 'Delhi' });

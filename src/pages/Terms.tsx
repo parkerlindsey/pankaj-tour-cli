@@ -1,6 +1,7 @@
 import { useLanguage } from '../context/LanguageContext';
 import PageHero from '../components/ui/PageHero';
 import { COMPANY_INFO } from '../utils/constants';
+import { useSEO, SEO_DATA, generateBreadcrumbSchema } from '../utils/seo';
 
 const termsContent = {
   bookingTerms: {
@@ -115,6 +116,15 @@ const termsContent = {
 
 export default function Terms() {
   const { t, isHindi } = useLanguage();
+
+  useSEO({
+    ...SEO_DATA.terms,
+    canonicalPath: '/terms',
+    structuredData: generateBreadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Terms', path: '/terms' },
+    ]),
+  });
 
   return (
     <>

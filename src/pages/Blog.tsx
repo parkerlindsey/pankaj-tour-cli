@@ -3,6 +3,7 @@ import { Calendar, Clock, ArrowRight, Tag } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import PageHero from '../components/ui/PageHero';
 import { BLOG_POSTS } from '../utils/constants';
+import { useSEO, SEO_DATA, generateBreadcrumbSchema } from '../utils/seo';
 
 const additionalPosts = [
   {
@@ -379,6 +380,15 @@ export default function Blog() {
   const { t, isHindi } = useLanguage();
   const [activeCategory, setActiveCategory] = useState('All');
   const [selectedPost, setSelectedPost] = useState<typeof allPosts[0] | null>(null);
+
+  useSEO({
+    ...SEO_DATA.blog,
+    canonicalPath: '/blog',
+    structuredData: generateBreadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Blog', path: '/blog' },
+    ]),
+  });
 
   const filteredPosts =
     activeCategory === 'All'

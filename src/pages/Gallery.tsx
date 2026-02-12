@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { X, ChevronLeft, ChevronRight } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import PageHero from '../components/ui/PageHero';
+import { useSEO, SEO_DATA, generateBreadcrumbSchema } from '../utils/seo';
 
 const galleryVideos = [
   { id: 1, src: '/images/video/pankaj-hgihway.mp4', titleEn: 'Highway Journey', titleHi: 'हाईवे यात्रा' },
@@ -40,6 +41,15 @@ export default function Gallery() {
   const { t, isHindi } = useLanguage();
   const [activeCategory, setActiveCategory] = useState('all');
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+
+  useSEO({
+    ...SEO_DATA.gallery,
+    canonicalPath: '/gallery',
+    structuredData: generateBreadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Gallery', path: '/gallery' },
+    ]),
+  });
 
   const filteredImages =
     activeCategory === 'all'

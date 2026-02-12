@@ -3,6 +3,7 @@ import { ChevronDown, Search, Phone, MessageCircle } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import PageHero from '../components/ui/PageHero';
 import { getCallUrl, getDirectWhatsAppUrl } from '../utils/whatsapp';
+import { useSEO, SEO_DATA, generateBreadcrumbSchema, generateFAQSchema } from '../utils/seo';
 
 const faqData = {
   booking: {
@@ -107,6 +108,19 @@ export default function FAQ() {
   const { t, isHindi } = useLanguage();
   const [searchTerm, setSearchTerm] = useState('');
   const [openItems, setOpenItems] = useState<Record<string, boolean>>({});
+
+  const faqSchemaData = Object.values(faqData).flatMap((category) =>
+    category.questions.map((q) => ({
+      question: q.qEn,
+      answer: q.aEn,
+    }))
+  );
+
+  useSEO({
+    ...SEO_DATA.faq,
+    canonicalPath: '/faq',
+    structuredData: generateFAQSchema(faqSchemaData),
+  });
 
   const toggleItem = (key: string) => {
     setOpenItems((prev) => ({ ...prev, [key]: !prev[key] }));

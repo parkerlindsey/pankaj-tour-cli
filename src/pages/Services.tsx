@@ -4,6 +4,7 @@ import PageHero from '../components/ui/PageHero';
 import SectionHeader from '../components/ui/SectionHeader';
 import { SERVICES } from '../utils/constants';
 import { openWhatsApp, getCallUrl, getDirectWhatsAppUrl } from '../utils/whatsapp';
+import { useSEO, SEO_DATA, generateBreadcrumbSchema, generateServiceSchema } from '../utils/seo';
 
 const iconMap: Record<string, any> = {
   Plane,
@@ -77,6 +78,15 @@ const bookingSteps = [
 
 export default function Services() {
   const { t, isHindi } = useLanguage();
+
+  useSEO({
+    ...SEO_DATA.services,
+    canonicalPath: '/services',
+    structuredData: generateBreadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Services', path: '/services' },
+    ]),
+  });
 
   const handleBookService = (serviceName: string) => {
     openWhatsApp({ service: serviceName });

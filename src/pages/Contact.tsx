@@ -5,9 +5,20 @@ import PageHero from '../components/ui/PageHero';
 import BookingForm from '../components/ui/BookingForm';
 import { COMPANY_INFO, SERVICES } from '../utils/constants';
 import { openWhatsApp, getCallUrl, getDirectWhatsAppUrl } from '../utils/whatsapp';
+import { useSEO, SEO_DATA, generateBreadcrumbSchema } from '../utils/seo';
 
 export default function Contact() {
   const { t, isHindi } = useLanguage();
+
+  useSEO({
+    ...SEO_DATA.contact,
+    canonicalPath: '/contact',
+    structuredData: generateBreadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Contact', path: '/contact' },
+    ]),
+  });
+
   const [formData, setFormData] = useState({
     name: '',
     email: '',

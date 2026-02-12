@@ -4,6 +4,7 @@ import PageHero from '../components/ui/PageHero';
 import SectionHeader from '../components/ui/SectionHeader';
 import { VEHICLES } from '../utils/constants';
 import { getCallUrl, getDirectWhatsAppUrl, openWhatsApp } from '../utils/whatsapp';
+import { useSEO, SEO_DATA, generateBreadcrumbSchema } from '../utils/seo';
 
 const pricingPhilosophy = {
   titleEn: 'Our Pricing Philosophy',
@@ -38,6 +39,15 @@ const exclusions = {
 
 export default function Pricing() {
   const { t, isHindi } = useLanguage();
+
+  useSEO({
+    ...SEO_DATA.pricing,
+    canonicalPath: '/pricing',
+    structuredData: generateBreadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Pricing', path: '/pricing' },
+    ]),
+  });
 
   const handleGetQuote = (vehicle?: string) => {
     openWhatsApp({ vehicle, message: 'I would like to get a price quote.' });

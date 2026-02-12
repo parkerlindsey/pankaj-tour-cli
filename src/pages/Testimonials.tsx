@@ -4,6 +4,7 @@ import PageHero from '../components/ui/PageHero';
 import SectionHeader from '../components/ui/SectionHeader';
 import { TESTIMONIALS } from '../utils/constants';
 import { getCallUrl, getDirectWhatsAppUrl } from '../utils/whatsapp';
+import { useSEO, SEO_DATA, generateBreadcrumbSchema } from '../utils/seo';
 
 const additionalTestimonials = [
   {
@@ -90,6 +91,15 @@ const allTestimonials = [...TESTIMONIALS, ...additionalTestimonials];
 
 export default function Testimonials() {
   const { t, isHindi } = useLanguage();
+
+  useSEO({
+    ...SEO_DATA.testimonials,
+    canonicalPath: '/testimonials',
+    structuredData: generateBreadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Testimonials', path: '/testimonials' },
+    ]),
+  });
 
   return (
     <>

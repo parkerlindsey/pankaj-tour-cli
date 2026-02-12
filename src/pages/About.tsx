@@ -3,6 +3,7 @@ import { useLanguage } from '../context/LanguageContext';
 import PageHero from '../components/ui/PageHero';
 import SectionHeader from '../components/ui/SectionHeader';
 import { COMPANY_INFO, STATS } from '../utils/constants';
+import { useSEO, SEO_DATA, generateBreadcrumbSchema } from '../utils/seo';
 
 const timeline = [
   { year: '2019', titleEn: 'Company Founded', titleHi: 'कंपनी की स्थापना', descEn: 'Started with 2 cars and a vision to provide premium travel services', descHi: 'प्रीमियम यात्रा सेवाएं प्रदान करने के दृष्टिकोण के साथ 2 कारों से शुरुआत की' },
@@ -22,6 +23,15 @@ const values = [
 
 export default function About() {
   const { t, isHindi } = useLanguage();
+
+  useSEO({
+    ...SEO_DATA.about,
+    canonicalPath: '/about',
+    structuredData: generateBreadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'About Us', path: '/about' },
+    ]),
+  });
 
   return (
     <>

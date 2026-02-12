@@ -4,6 +4,7 @@ import PageHero from '../components/ui/PageHero';
 import SectionHeader from '../components/ui/SectionHeader';
 import { VEHICLES } from '../utils/constants';
 import { openWhatsApp, getCallUrl, getDirectWhatsAppUrl } from '../utils/whatsapp';
+import { useSEO, SEO_DATA, generateBreadcrumbSchema } from '../utils/seo';
 
 const vehicleSpecs = {
   dzire: {
@@ -34,6 +35,15 @@ const vehicleSpecs = {
 
 export default function Fleet() {
   const { t, isHindi } = useLanguage();
+
+  useSEO({
+    ...SEO_DATA.fleet,
+    canonicalPath: '/fleet',
+    structuredData: generateBreadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: 'Fleet', path: '/fleet' },
+    ]),
+  });
 
   const handleBookVehicle = (vehicleName: string) => {
     openWhatsApp({ vehicle: vehicleName });
