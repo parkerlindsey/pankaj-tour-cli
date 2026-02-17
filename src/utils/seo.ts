@@ -90,12 +90,12 @@ export const SEO_DATA = {
   home: {
     title: 'Best Taxi & Cab Service in Delhi NCR, West Patel Nagar',
     description: 'Pankaj Tour and Travels - Best taxi and cab service in West Patel Nagar, Delhi NCR. Book affordable cabs for airport transfer, outstation trips, local packages. 24/7 service. Call +91 9871293944',
-    keywords: 'taxi service west patel nagar, cab booking delhi, taxi near me, cab service delhi ncr, airport taxi delhi, outstation cab delhi, car rental delhi, innova on rent, tempo traveller delhi, taxi service karol bagh, cab service rajendra place, taxi patel nagar, delhi to agra taxi, delhi to jaipur cab, delhi to manali taxi, cheap taxi delhi, best cab service delhi, reliable taxi service, 24 hour taxi delhi',
+    keywords: 'taxi service west patel nagar, cab booking delhi, taxi near me, cab service delhi ncr, airport taxi delhi, outstation cab delhi, car rental delhi, innova on rent, tempo traveller delhi, taxi service karol bagh, cab service rajendra place, taxi patel nagar, delhi to agra taxi, delhi to jaipur cab, delhi to manali taxi, cheap taxi delhi, best cab service delhi, reliable taxi service, 24 hour taxi delhi, west patel nagar to airport taxi, shadipur taxi service, moti nagar cab, rajouri garden taxi, ramesh nagar cab service, punjabi bagh taxi, paschim vihar cab, naraina taxi, dhaula kuan cab service, east patel nagar taxi, jhandewalan taxi service, karol bagh to airport cab, delhi cantt taxi, delhi university cab service, patel nagar metro taxi',
   },
   services: {
     title: 'Taxi Services - Airport Transfer, Outstation, Local Rental',
     description: 'Premium taxi services in Delhi NCR - Airport pickup/drop, outstation trips to Agra, Jaipur, Manali, local packages, corporate car rental, wedding cars. Book now at Pankaj Tour and Travels.',
-    keywords: 'airport taxi service delhi, outstation cab booking, local taxi rental delhi, corporate car rental, wedding car service delhi, railway station taxi, hourly cab rental, delhi sightseeing taxi, IGI airport cab, domestic terminal taxi',
+    keywords: 'airport taxi service delhi, outstation cab booking, local taxi rental delhi, corporate car rental, wedding car service delhi, railway station taxi, hourly cab rental, delhi sightseeing taxi, IGI airport cab, domestic terminal taxi, west patel nagar airport taxi, IGI to west patel nagar cab, new delhi railway station taxi, delhi junction cab, sarai rohilla taxi service, airport drop west delhi, outstation from west patel nagar, wedding car karol bagh, corporate cab rajendra place',
   },
   fleet: {
     title: 'Our Fleet - Dzire, Ertiga, Innova Crysta, Tempo Traveller',
@@ -105,7 +105,7 @@ export const SEO_DATA = {
   coverage: {
     title: 'Service Areas - Delhi NCR & Outstation Coverage',
     description: 'Taxi service covering all Delhi NCR - West Patel Nagar, Karol Bagh, Rajendra Place, Noida, Gurgaon. Outstation to Agra, Jaipur, Manali, Rishikesh, Haridwar and more destinations.',
-    keywords: 'taxi service delhi ncr, cab west patel nagar, taxi karol bagh, cab rajendra place, noida taxi, gurgaon cab, delhi to agra taxi, delhi to jaipur cab, delhi to manali taxi, delhi to rishikesh cab, delhi to haridwar taxi',
+    keywords: 'taxi service delhi ncr, cab west patel nagar, taxi karol bagh, cab rajendra place, noida taxi, gurgaon cab, delhi to agra taxi, delhi to jaipur cab, delhi to manali taxi, delhi to rishikesh cab, delhi to haridwar taxi, west delhi taxi service, central delhi cab, north delhi taxi, dwarka cab service, rohini taxi, pitampura cab, janakpuri taxi service, south delhi cab, vasant vihar taxi, green park cab, saket taxi, south extension cab service, lajpat nagar taxi, nehru place cab, connaught place taxi, faridabad cab, greater noida taxi, noida extension cab',
   },
   about: {
     title: 'About Us - Trusted Taxi Service Since 2019',
@@ -115,7 +115,7 @@ export const SEO_DATA = {
   contact: {
     title: 'Contact Us - Book Taxi in West Patel Nagar Delhi',
     description: 'Contact Pankaj Tour and Travels for taxi booking. Call +91 9871293944. Located at A 1/13 Baba Faridpuri, West Patel Nagar, Delhi 110008. 24/7 service available.',
-    keywords: 'taxi booking contact delhi, cab service phone number, west patel nagar taxi contact, delhi cab booking whatsapp, 24 hour taxi helpline',
+    keywords: 'taxi booking contact delhi, cab service phone number, west patel nagar taxi contact, delhi cab booking whatsapp, 24 hour taxi helpline, book taxi west delhi, taxi near me west patel nagar, instant cab booking delhi, quick taxi service, emergency taxi delhi, midnight taxi service, early morning cab delhi, late night taxi west patel nagar',
   },
   pricing: {
     title: 'Taxi Rates & Pricing - Affordable Cab Fares Delhi',
