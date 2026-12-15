@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { Routes, Route } from 'react-router-dom';
 import { LanguageProvider } from './context/LanguageContext';
 import Layout from './components/layout/Layout';
 import Home from './pages/Home';
@@ -17,9 +17,8 @@ import Terms from './pages/Terms';
 function App() {
   return (
     <LanguageProvider>
-      <BrowserRouter>
-        <Layout>
-          <Routes>
+      <Layout>
+        <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
             <Route path="/services" element={<Services />} />
@@ -32,9 +31,8 @@ function App() {
             <Route path="/faq" element={<FAQ />} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/terms" element={<Terms />} />
-          </Routes>
-        </Layout>
-      </BrowserRouter>
+        </Routes>
+      </Layout>
     </LanguageProvider>
   );
 }

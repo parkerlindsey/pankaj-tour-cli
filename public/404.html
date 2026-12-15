@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pankaj Tour and Travels</title>
+    <script>
+      // GitHub Pages has no server-side rewrites, so direct visits to a
+      // route like /about return 404. Stash the path and reroute to the
+      // app entry point, which restores the route after it loads.
+      (function () {
+        var path = window.location.pathname + window.location.search + window.location.hash;
+        sessionStorage.setItem('gh-pages-redirect', path);
+        var base = window.location.pathname.replace(/\/[^/]*$/, '/');
+        window.location.replace(base);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
